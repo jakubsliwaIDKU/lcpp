@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Legnickie Centrum Psychoterapii i Psychodietetyki</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <a href="tel:123456789">📞 123 456 789</a>
+  <a href="mailto:kontakt@lcpp.pl">✉ kontakt@lcpp.pl</a>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-brand">
+    <span class="nav-brand-name">Legnickie Centrum Psychoterapii<br>i Psychodietetyki</span>
+    <span class="nav-brand-sub">Biskupia 3, Legnica</span>
+  </a>
+  <button class="nav-hamburger" id="navToggle" aria-label="Otwórz menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#uslugi">Usługi</a></li>
+    <li><a href="#onas">O nas</a></li>
+    <li><a href="#zespol">Zespół</a></li>
+    <li><a href="#cennik">Cennik</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#kontakt" class="nav-btn">Umów wizytę</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <span class="hero-label">Legnica · Biskupia 3</span>
+    <h1>
+      Zadbaj o siebie<br>
+      <em>od środka</em>
+    </h1>
+    <p class="hero-desc">
+      To miejsce jest dla Ciebie, jeśli zmagasz się z trudnościami emocjonalnymi, kryzysami, uzależnieniami albo po prostu chcesz coś zmienić. Nie musisz mieć gotowej odpowiedzi ani „poważnego problemu" — wystarczy, że coś Cię uwiera.
+    </p>
+    <div class="hero-actions">
+      <a href="#kontakt" class="btn-primary">Umów pierwszą wizytę</a>
+      <a href="#uslugi" class="btn-ghost">Poznaj ofertę</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-img">
+      <img src="img/foto-01.jpg" alt="Gabinet psychoterapii" class="photo-real" onerror="this.remove()">
+      <svg viewBox="0 0 400 533" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="533" fill="url(#herograd)"/>
+        <defs>
+          <radialGradient id="herograd" cx="40%" cy="60%">
+            <stop offset="0%" stop-color="#c8ddd0"/>
+            <stop offset="100%" stop-color="#7a9e86"/>
+          </radialGradient>
+        </defs>
+        <ellipse cx="200" cy="420" rx="160" ry="120" fill="rgba(58,90,66,0.25)"/>
+        <ellipse cx="320" cy="300" rx="80" ry="140" fill="rgba(58,90,66,0.15)"/>
+        <ellipse cx="100" cy="200" rx="100" ry="80" fill="rgba(255,255,255,0.1)"/>
+        <path d="M200 480 C200 480 198 380 200 280 C202 180 180 120 160 80" stroke="rgba(58,90,66,0.5)" stroke-width="3" fill="none"/>
+        <ellipse cx="160" cy="200" rx="50" ry="25" fill="rgba(58,90,66,0.4)" transform="rotate(-30 160 200)"/>
+        <ellipse cx="230" cy="290" rx="45" ry="22" fill="rgba(58,90,66,0.3)" transform="rotate(25 230 290)"/>
+        <ellipse cx="155" cy="340" rx="40" ry="20" fill="rgba(58,90,66,0.35)" transform="rotate(-20 155 340)"/>
+        <circle cx="80" cy="100" r="30" fill="rgba(255,255,255,0.08)"/>
+        <circle cx="350" cy="80" r="18" fill="rgba(255,255,255,0.07)"/>
+      </svg>
+    </div>
+    <div class="hero-badge">
+      <span class="badge-icon">🕊️</span>
+      <div>
+        <p class="badge-title">Bezpieczna przestrzeń</p>
+        <p class="badge-sub">Dyskrecja i brak oceniania</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- USŁUGI -->
+<section class="section services-bg" id="uslugi">
+  <div class="section-header">
+    <span class="section-label">Oferta</span>
+    <h2 class="section-title">Jak możemy<br><em>Ci pomóc?</em></h2>
+  </div>
+  <div class="services-grid">
+    <a class="service-card" href="#kontakt">
+      <span class="sc-num">01</span>
+      <span class="sc-icon">🧠</span>
+      <span class="sc-arrow">↗</span>
+      <h3 class="sc-title">Psychoterapia indywidualna</h3>
+      <p class="sc-desc">Regularne sesje, w których razem przyglądamy się temu, co sprawia trudność. Pracujemy z lękiem, depresją, trudnościami w relacjach i kryzysami życiowymi.</p>
+    </a>
+    <a class="service-card" href="#kontakt">
+      <span class="sc-num">02</span>
+      <span class="sc-icon">🥗</span>
+      <span class="sc-arrow">↗</span>
+      <h3 class="sc-title">Psychodietetyka</h3>
+      <p class="sc-desc">Praca z relacją do jedzenia, ciała i emocji z jedzeniem związanych. Zaburzenia odżywiania, jedzenie kompulsywne, problemy z wagą o podłożu psychicznym.</p>
+    </a>
+    <a class="service-card" href="#kontakt">
+      <span class="sc-num">03</span>
+      <span class="sc-icon">👫</span>
+      <span class="sc-arrow">↗</span>
+      <h3 class="sc-title">Terapia par</h3>
+      <p class="sc-desc">Wsparcie dla par w kryzysie, przy problemach komunikacyjnych, po zdradzie lub gdy trudno znaleźć wspólny język. Pracujemy razem — z oboma stronami.</p>
+    </a>
+    <a class="service-card" href="#kontakt">
+      <span class="sc-num">04</span>
+      <span class="sc-icon">🧒</span>
+      <span class="sc-arrow">↗</span>
+      <h3 class="sc-title">Psychoterapia dzieci i młodzieży</h3>
+      <p class="sc-desc">Problemy emocjonalne, trudności szkolne, lęki, zaburzenia zachowania. Pracujemy z dzieckiem i wspieramy rodziców w rozumieniu jego potrzeb.</p>
+    </a>
+    <a class="service-card" href="#kontakt">
+      <span class="sc-num">05</span>
+      <span class="sc-icon">🤝</span>
+      <span class="sc-arrow">↗</span>
+      <h3 class="sc-title">Konsultacja psychologiczna</h3>
+      <p class="sc-desc">Jednorazowe lub kilkusesyjne spotkanie diagnostyczne. Pomaga zdecydować, czego potrzebujesz i jaka forma wsparcia będzie dla Ciebie najlepsza.</p>
+    </a>
+    <a class="service-card" href="#kontakt">
+      <span class="sc-num">06</span>
+      <span class="sc-icon">💻</span>
+      <span class="sc-arrow">↗</span>
+      <h3 class="sc-title">Terapia online</h3>
+      <p class="sc-desc">Pełnoprawne sesje przez internet — dla osób, które nie mogą lub nie chcą przychodzić do gabinetu. Bezpieczna platforma, ten sam standard wsparcia.</p>
+    </a>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- O NAS -->
+<section class="section about-bg" id="onas">
+  <div class="about-grid">
+    <div class="about-img">
+      <img src="img/42.jpg " alt="Zespół terapeutów" class="photo-real" onerror="this.remove()">
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="400" fill="url(#aboutgrad)"/>
+        <defs>
+          <radialGradient id="aboutgrad" cx="50%" cy="40%">
+            <stop offset="0%" stop-color="#b8ccbc"/>
+            <stop offset="100%" stop-color="#5a7a62"/>
+          </radialGradient>
+        </defs>
+        <circle cx="200" cy="200" r="120" fill="rgba(255,255,255,0.07)"/>
+        <circle cx="200" cy="200" r="80" fill="rgba(255,255,255,0.06)"/>
+        <circle cx="200" cy="130" r="35" fill="rgba(255,255,255,0.2)"/>
+        <path d="M155 220 Q200 260 245 220 Q250 280 200 300 Q150 280 155 220Z" fill="rgba(255,255,255,0.15)"/>
+        <ellipse cx="320" cy="80" rx="40" ry="20" fill="rgba(58,90,66,0.4)" transform="rotate(-40 320 80)"/>
+        <ellipse cx="80" cy="320" rx="35" ry="18" fill="rgba(58,90,66,0.3)" transform="rotate(30 80 320)"/>
+      </svg>
+    </div>
+    <div class="about-text">
+      <span class="section-label">O nas</span>
+      <h2 class="section-title">Tworzymy miejsce,<br><em>gdzie można odetchnąć</em></h2>
+      <p>Jesteśmy zespołem terapeutów, którzy regularnie korzystają z superwizji i współpracują ze sobą, dbając o etykę i jakość pracy. Tworzymy miejsce bez nadęcia — ludzkie, spokojne i takie, w którym można mówić normalnym językiem o trudnych sprawach.</p>
+      <p>Pracujemy w oparciu o empatię, poufność i współpracę. Nie oceniamy, nie narzucamy gotowych rozwiązań i nie przyspieszamy na siłę. Tempo i kierunek pracy ustalamy wspólnie — tak, żeby było bezpiecznie i sensownie.</p>
+      <div class="about-values">
+        <div class="av-item"><div class="av-dot"></div> Regularna superwizja kliniczna</div>
+        <div class="av-item"><div class="av-dot"></div> Praca zgodna z etycznymi standardami PTPs i PTP</div>
+        <div class="av-item"><div class="av-dot"></div> Pełna dyskrecja i bezpieczna przestrzeń</div>
+        <div class="av-item"><div class="av-dot"></div> Dostępne terminy w ciągu kilku dni</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DLA KOGO -->
+<section class="section-sm forwho-bg">
+  <div class="section-header">
+    <span class="section-label">Dla kogo</span>
+    <h2 class="section-title">Z jakimi trudnościami<br><em>możesz do nas trafić</em></h2>
+    <p class="section-sub">Terapia nie jest tylko dla osób w kryzysie. Jest dla tych, którzy czują, że coś w ich życiu wymaga uwagi, zrozumienia albo zmiany.</p>
+  </div>
+  <div class="forwho-grid">
+    <div class="fw-card fade-up">
+      <span class="fw-em">😔</span>
+      <p class="fw-title">Depresja i stany obniżonego nastroju</p>
+      <p class="fw-desc">Brak energii, utrata radości, poczucie beznadziei — to sygnały, że warto poszukać wsparcia.</p>
+    </div>
+    <div class="fw-card fade-up d1">
+      <span class="fw-em">😰</span>
+      <p class="fw-title">Lęk i napięcie</p>
+      <p class="fw-desc">Przewlekły niepokój, ataki paniki, lęki społeczne, fobie — pracujemy z każdym z tych obszarów.</p>
+    </div>
+    <div class="fw-card fade-up d2">
+      <span class="fw-em">💔</span>
+      <p class="fw-title">Trudności w relacjach</p>
+      <p class="fw-desc">Konflikty, samotność, powtarzające się wzorce w związkach, trudności z bliskością.</p>
+    </div>
+    <div class="fw-card fade-up">
+      <span class="fw-em">🍽️</span>
+      <p class="fw-title">Zaburzenia odżywiania</p>
+      <p class="fw-desc">Anoreksja, bulimia, kompulsywne jedzenie, trudna relacja z własnym ciałem i wagą.</p>
+    </div>
+    <div class="fw-card fade-up d1">
+      <span class="fw-em">🌊</span>
+      <p class="fw-title">Kryzysy i traumy</p>
+      <p class="fw-desc">Żałoba, wypalenie zawodowe, trudne doświadczenia z przeszłości, nagła zmiana życiowa.</p>
+    </div>
+    <div class="fw-card fade-up d2">
+      <span class="fw-em">🔍</span>
+      <p class="fw-title">Nie wiesz, czego potrzebujesz?</p>
+      <p class="fw-desc">Czasem wystarczy przyjść i porozmawiać. Razem znajdziemy odpowiedź na to, co sprawia Ci trudność.</p>
+    </div>
+  </div>
+
+  <div class="kiedy-wrap">
+    <span class="section-label">Kiedy warto</span>
+    <p style="font-size:0.93rem;color:var(--text-mid);font-weight:300;margin-top:0.3rem;margin-bottom:0;">Warto rozważyć terapię, gdy:</p>
+    <ul class="kiedy-list">
+      <li><span class="kd"></span>coś w Twoim życiu zaczyna Cię regularnie obciążać, a dotychczasowe sposoby radzenia sobie przestają działać</li>
+      <li><span class="kd"></span>masz poczucie utknięcia, powtarzających się schematów w relacjach, pracy albo emocjach</li>
+      <li><span class="kd"></span>coraz częściej towarzyszą Ci napięcie, smutek, lęk, złość lub poczucie pustki</li>
+      <li><span class="kd"></span>z zewnątrz „wszystko wygląda w porządku", ale wewnętrznie czujesz, że to nie do końca prawda</li>
+      <li><span class="kd"></span>chcesz lepiej rozumieć swoje reakcje, potrzeby i granice</li>
+    </ul>
+    <p class="kiedy-note">Nie trzeba czekać, aż „będzie naprawdę źle". Dla wielu osób terapia jest formą dbania o siebie — tak samo realną jak dbanie o zdrowie fizyczne.</p>
+  </div>
+
+  <div class="problem-note fade-up">
+    <p class="problem-q">„Czy to już jest problem, czy jeszcze nie?"</p>
+    <p class="problem-a">To jedno z najczęstszych pytań. Dobra wiadomość jest taka, że nie musisz tego rozstrzygać samodzielnie. Jeśli coś Cię zastanawia, martwi albo wraca mimo prób poradzenia sobie — to wystarczający powód, by przyjść i o tym porozmawiać. Terapia nie polega na ocenianiu, czy Twoje trudności są „wystarczająco poważne". Chodzi o to, czy są ważne dla Ciebie.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq-bg" id="faq">
+  <div class="section-header">
+    <span class="section-label">Pytania i odpowiedzi</span>
+    <h2 class="section-title">Najczęściej<br><em>pytacie o...</em></h2>
+  </div>
+
+  <div class="faq-list">
+    <div class="faq-item">
+      <details>
+        <summary>Czy muszę wiedzieć, z czym przychodzę?</summary>
+        <p class="faq-answer">Nie. Wiele osób przychodzi z poczuciem „coś jest nie tak", ale bez jasnej nazwy. To absolutnie OK. W terapii wspólnie porządkujemy to, co się dzieje i nadajemy temu sens — nie musisz mieć diagnozy ani gotowej historii.</p>
+      </details>
+    </div>
+    <div class="faq-item">
+      <details>
+        <summary>Czy terapia boli?</summary>
+        <p class="faq-answer">Czasem bywa emocjonalnie trudna, bo dotykamy ważnych spraw. Ale to nie jest „rozgrzebywanie ran dla zasady". Tempo dostosowujemy do Ciebie — bez przymusu, bez popychania. Wielu ludzi mówi raczej o ulgach niż o bólu.</p>
+      </details>
+    </div>
+    <div class="faq-item">
+      <details>
+        <summary>Co jeśli nie „kliknie" z terapeutą?</summary>
+        <p class="faq-answer">To się zdarza — i to nie jest niczyja wina. Relacja terapeutyczna jest kluczowa, więc jeśli czujesz, że to nie to, masz prawo to powiedzieć albo zmienić terapeutę. Czasem jedno spotkanie wystarczy, żeby to sprawdzić.</p>
+      </details>
+    </div>
+    <div class="faq-item">
+      <details>
+        <summary>Ile spotkań potrzeba?</summary>
+        <p class="faq-answer">To bardzo indywidualne. Niektórym pomaga kilka spotkań, inni pracują dłużej. Na początku rozmawiamy o Twoich potrzebach i celach, a potem na bieżąco sprawdzamy, co ma sens. Terapia nie jest „na zawsze" z definicji.</p>
+      </details>
+    </div>
+  </div>
+
+  <div class="myths-wrap">
+    <div class="myths-head">
+      <h3 class="myths-title">Mity o psychoterapii</h3>
+      <p class="myths-sub">Kilka przekonań, które często powstrzymują przed zgłoszeniem się po pomoc.</p>
+    </div>
+    <div class="myths-grid">
+      <div class="myth-card fade-up">
+        <p class="myth-label">Mit</p>
+        <p class="myth-text"><strong>„Na terapię chodzą tylko osoby słabe"</strong> — w rzeczywistości często trafiają tam osoby bardzo odpowiedzialne, które chcą świadomie przyjrzeć się sobie.</p>
+      </div>
+      <div class="myth-card fade-up d1">
+        <p class="myth-label">Mit</p>
+        <p class="myth-text"><strong>„Trzeba mieć diagnozę"</strong> — nie. Wiele osób przychodzi bez konkretnej etykiety, z pytaniami i wątpliwościami.</p>
+      </div>
+      <div class="myth-card fade-up d2">
+        <p class="myth-label">Mit</p>
+        <p class="myth-text"><strong>„Terapeuta mówi, co robić"</strong> — terapia to proces wspólnego rozumienia, a nie dawanie gotowych recept.</p>
+      </div>
+      <div class="myth-card fade-up d3">
+        <p class="myth-label">Mit</p>
+        <p class="myth-text"><strong>„Jak pójdę na terapię, to znaczy, że coś jest ze mną nie tak"</strong> — przeciwnie: to sygnał, że traktujesz siebie poważnie.</p>
+      </div>
+    </div>
+    <p class="myths-closing">Terapia jest przestrzenią do rozmowy, refleksji i zmiany w tempie, które jest dla Ciebie bezpieczne. Nie musisz wiedzieć dokładnie, czego potrzebujesz — wystarczy, że chcesz się temu przyjrzeć z kimś uważnym i profesjonalnym.</p>
+  </div>
+</section>
+
+<!-- ZESPÓŁ -->
+<section class="section team-bg" id="zespol">
+  <div class="section-header">
+    <span class="section-label">Specjaliści</span>
+    <h2 class="section-title">Nasz <em>zespół</em></h2>
+    <p class="section-sub">Wszyscy nasi specjaliści pracują pod regularną superwizją i stale poszerzają kwalifikacje.</p>
+  </div>
+  <div class="team-grid">
+    <div class="team-card fade-up">
+      <div class="team-photo">
+        <img src="img/team-1.jpg" alt="Anna Kowalska" class="photo-real" onerror="this.remove()">
+        <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+          <rect width="300" height="400" fill="url(#tg1)"/>
+          <defs>
+            <linearGradient id="tg1" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#c8d8cc"/>
+              <stop offset="100%" stop-color="#7a9e86"/>
+            </linearGradient>
+          </defs>
+          <circle cx="150" cy="140" r="55" fill="rgba(255,255,255,0.2)"/>
+          <path d="M50 400 Q150 320 250 400" fill="rgba(58,90,66,0.4)"/>
+        </svg>
+      </div>
+      <div class="team-info">
+        <p class="team-name">Anna Kowalska</p>
+        <p class="team-role">Psychoterapeuta</p>
+        <p class="team-spec">Psychoterapia indywidualna · Terapia par · Nurt psychodynamiczny</p>
+      </div>
+    </div>
+    <div class="team-card fade-up d1">
+      <div class="team-photo team-photo-2">
+        <img src="img/team-2.jpg" alt="Marta Nowak" class="photo-real" onerror="this.remove()">
+        <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+          <rect width="300" height="400" fill="url(#tg2)"/>
+          <defs>
+            <linearGradient id="tg2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#d8c8c0"/>
+              <stop offset="100%" stop-color="#aa8a80"/>
+            </linearGradient>
+          </defs>
+          <circle cx="150" cy="140" r="55" fill="rgba(255,255,255,0.2)"/>
+          <path d="M50 400 Q150 320 250 400" fill="rgba(160,100,80,0.3)"/>
+        </svg>
+      </div>
+      <div class="team-info">
+        <p class="team-name">Marta Nowak</p>
+        <p class="team-role">Psychodietetyk · Psycholog</p>
+        <p class="team-spec">Psychodietetyka · Zaburzenia odżywiania · Praca z ciałem</p>
+      </div>
+    </div>
+    <div class="team-card fade-up d2">
+      <div class="team-photo team-photo-3">
+        <img src="img/team-3.jpg" alt="Piotr Wiśniewski" class="photo-real" onerror="this.remove()">
+        <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+          <rect width="300" height="400" fill="url(#tg3)"/>
+          <defs>
+            <linearGradient id="tg3" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#c8ccd8"/>
+              <stop offset="100%" stop-color="#8a90aa"/>
+            </linearGradient>
+          </defs>
+          <circle cx="150" cy="140" r="55" fill="rgba(255,255,255,0.2)"/>
+          <path d="M50 400 Q150 320 250 400" fill="rgba(80,90,140,0.3)"/>
+        </svg>
+      </div>
+      <div class="team-info">
+        <p class="team-name">Piotr Wiśniewski</p>
+        <p class="team-role">Psycholog · Terapeuta CBT</p>
+        <p class="team-spec">Psychoterapia dzieci i młodzieży · Lęki · Terapia poznawczo-behawioralna</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CENNIK -->
+<section class="section pricing-bg" id="cennik">
+  <div class="section-header">
+    <span class="section-label">Cennik</span>
+    <h2 class="section-title">Przejrzyste <em>stawki</em></h2>
+    <p class="section-sub">Wszystkie ceny są stałe i znane z góry — bez ukrytych kosztów. W razie pytań zadzwoń lub napisz przed pierwszą wizytą.</p>
+  </div>
+  <div class="pricing-grid">
+    <div class="price-card featured fade-up">
+      <p class="price-label">Psychoterapia indywidualna</p>
+      <p class="price-amt">220 zł</p>
+      <span class="price-unit">za sesję</span>
+      <p class="price-desc">Regularne spotkania indywidualne z wybranym psychoterapeutą — w Twoim tempie i kierunku.</p>
+      <p class="price-duration">50 min</p>
+    </div>
+    <div class="price-card fade-up d1">
+      <p class="price-label">Terapia par</p>
+      <p class="price-amt">350 zł</p>
+      <span class="price-unit">za sesję</span>
+      <p class="price-desc">Spotkania dla obojga partnerów — w kryzysie, przy trudnościach komunikacyjnych lub chęci zmiany.</p>
+      <p class="price-duration">90 min · co 2 tygodnie</p>
+    </div>
+    <div class="price-card fade-up d2">
+      <p class="price-label">Terapia rodzin</p>
+      <p class="price-amt">350 zł</p>
+      <span class="price-unit">za sesję</span>
+      <p class="price-desc">Praca z całym systemem rodzinnym, kiedy trudności dotykają relacji między jej członkami.</p>
+      <p class="price-duration">90 min · co 2 tygodnie</p>
+    </div>
+    <div class="price-card fade-up">
+      <p class="price-label">Terapia uzależnień</p>
+      <p class="price-amt">220 zł</p>
+      <span class="price-unit">za sesję</span>
+      <p class="price-desc">Praca z uzależnieniami od substancji i behawioralnymi — bez oceniania, w stałym rytmie spotkań.</p>
+      <p class="price-duration">50 min</p>
+    </div>
+    <div class="price-card fade-up d1">
+      <p class="price-label">Psycholog dziecięcy</p>
+      <p class="price-amt">220 zł</p>
+      <span class="price-unit">za sesję</span>
+      <p class="price-desc">Wsparcie psychologiczne dla dzieci i młodzieży — trudności emocjonalne, lęki, problemy szkolne i rozwojowe.</p>
+      <p class="price-duration">50 min</p>
+    </div>
+    <div class="price-card fade-up d2">
+      <p class="price-label">Diagnoza psychologiczna</p>
+      <p class="price-amt" style="font-size:1.45rem;line-height:1.15;">wycena<br>indywidualna</p>
+      <span class="price-unit"> </span>
+      <p class="price-desc">Pełna diagnoza psychologiczna — m.in. ADHD, spektrum autyzmu, zaburzenia nastroju. Koszt zależny od zakresu badania, ustalany przed jego rozpoczęciem.</p>
+      <p class="price-duration">zakres ustalany indywidualnie</p>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section class="section contact-bg" id="kontakt">
+  <div class="contact-grid">
+    <div>
+      <span class="section-label" style="color:rgba(255,255,255,0.45)">Kontakt</span>
+      <h2 class="contact-title">Zrób pierwszy<br><em>krok</em></h2>
+      <p class="contact-sub">Napisz lub zadzwoń — odpiszemy w ciągu 24 godzin i zaproponujemy najbliższy wolny termin.</p>
+      <div class="contact-items">
+        <a href="tel:123456789" class="ci"><div class="ci-icon">📞</div> 123 456 789</a>
+        <a href="mailto:kontakt@lcpp.pl" class="ci"><div class="ci-icon">✉️</div> kontakt@lcpp.pl</a>
+        <div class="ci"><div class="ci-icon">📍</div> ul. Biskupia 3, Legnica</div>
+        <div class="ci"><div class="ci-icon">🕐</div> Pon–Pt 8:00–20:00, Sob 9:00–15:00</div>
+      </div>
+    </div>
+
+    <form class="contact-form" onsubmit="return false">
+      <h3 class="form-title">Umów pierwszą wizytę</h3>
+      <p class="form-sub">Odpiszemy z propozycją terminu w ciągu 24h</p>
+      <div class="f-row">
+        <div class="ff"><label>Imię</label><input type="text" placeholder="Anna"></div>
+        <div class="ff"><label>Telefon lub email</label><input type="text" placeholder="+48 xxx xxx xxx"></div>
+      </div>
+      <div class="ff">
+        <label>Rodzaj wsparcia</label>
+        <select>
+          <option value="">Nie wiem jeszcze / chcę to omówić</option>
+          <option>Psychoterapia indywidualna</option>
+          <option>Terapia par</option>
+          <option>Terapia rodzin</option>
+          <option>Terapia uzależnień</option>
+          <option>Psycholog dziecięcy</option>
+          <option>Diagnoza psychologiczna</option>
+          <option>Psychodietetyka</option>
+          <option>Konsultacja psychologiczna</option>
+        </select>
+      </div>
+      <div class="ff">
+        <label>Co chcesz nam powiedzieć? (opcjonalnie)</label>
+        <textarea placeholder="Możesz napisać w kilku słowach, z czym chcesz się do nas zgłosić. To ułatwi dopasowanie specjalisty."></textarea>
+      </div>
+      <p class="form-note">Twoje dane są bezpieczne. Nie udostępniamy ich nikomu i używamy wyłącznie do kontaktu w sprawie umówienia wizyty.</p>
+      <button type="submit" class="form-submit">Wyślij →</button>
+    </form>
+  </div>
+</section>
+
+<!-- MAPA -->
+<div class="map-section">
+  <div class="map-card">
+    <iframe
+      src="https://maps.google.com/maps?q=Biskupia+3,+59-220+Legnica&output=embed&hl=pl"
+      width="100%" height="380"
+      style="border:0;" allowfullscreen="" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+    <div class="map-bar">
+      <span>ul. Biskupia 3, 59-220 Legnica</span>
+      <a href="https://maps.google.com/?q=Biskupia+3,+59-220+Legnica" target="_blank" rel="noopener">Otwórz w Mapach →</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <a href="#" class="footer-brand">Legnickie Centrum Psychoterapii i Psychodietetyki</a>
+  <p class="footer-copy">© 2025 · ul. Biskupia 3, Legnica · 123 456 789</p>
+  <ul class="footer-links">
+    <li><a href="#">Polityka prywatności</a></li>
+    <li><a href="#">RODO</a></li>
+    <li><a href="#">Facebook</a></li>
+  </ul>
+</footer>
+
+<script>
+// Scroll animations
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+// Hamburger menu
+const toggle = document.getElementById('navToggle');
+const navLinks = document.getElementById('navLinks');
+toggle.addEventListener('click', () => {
+  toggle.classList.toggle('open');
+  navLinks.classList.toggle('open');
+});
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    toggle.classList.remove('open');
+    navLinks.classList.remove('open');
+  });
+});
+</script>
+</body>
+</html>
